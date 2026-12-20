@@ -1,3 +1,7 @@
+rustup:
+	@echo "Installing Rust toolchain..."
+	curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
 install:
 	cargo clean &&\
 		cargo build -j 1
